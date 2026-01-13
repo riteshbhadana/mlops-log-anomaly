@@ -1,0 +1,14 @@
+artifact_path: file:///C:/Users/ACER/Documents/mlops-log-anomaly/mlruns/2/models/m-4213d837647f4c2691c1011c89a3e37e/artifacts
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.1
+mlflow_version: 3.8.1
+model_id: m-4213d837647f4c2691c1011c89a3e37e
+model_size_bytes: 2268
+model_uuid: m-4213d837647f4c2691c1011c89a3e37e
+prompts: null
+run_id: 9b2895a7bb634093a615686412c81712
+utc_time_created: '2026-01-13 12:29:34.365221'
